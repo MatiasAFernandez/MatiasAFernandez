@@ -62,9 +62,7 @@
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MatiasAFernandez&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MatiasAFernandez&layout=compact&langs_count=8&theme=synthwave&include_all_commits=true&count_private=true"/>
 
-![𝚐𝚒𝚝𝚑𝚞𝚋 𝚐𝚛𝚊𝚙𝚑](https://activity-graph.herokuapp.com/graph?username=FernandezAMatias&theme=react-dark&hide_border=true&area=true)
-
-![3D Profile](https://github.com/JayantGoel001/JayantGoel001/blob/master/profile-3d-contrib/profile-night-rainbow.svg)
+![Mis contribuciones](./profile-3d-contrib/profile-night-rainbow.svg)
 
 </a>
 </p>
