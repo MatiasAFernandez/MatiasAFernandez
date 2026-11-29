@@ -55,7 +55,7 @@
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
-## <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="50" height="35px" /> Estadísticas de Github
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> Estadísticas de Github
 
 <p align="center">
 <a href="https://github.com/azizovrafael">
