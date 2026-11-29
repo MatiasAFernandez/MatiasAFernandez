@@ -59,11 +59,10 @@
 
 <div align="center">
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats" title="Go to Source">
-    <img width="396" src="https://streak-stats.demolab.com/?user=MatiasAFernandez&theme=react&border=61dafb" alt="Racha de Matias" />
+    <img width="49%" src="https://streak-stats.demolab.com/?user=MatiasAFernandez&theme=react&border=61dafb" alt="Racha de Matias" />
   </a>
-  <br><br>
   <a href="https://github.com/stats-organization/github-stats-extended" title="Go to Source">
-    <img width="396" src="https://github-stats-extended.vercel.app/api?username=MatiasAFernandez&show_icons=true&theme=react&border_color=61dafb" alt="Estadísticas de Matias" />
+    <img width="49%" src="https://github-stats-extended.vercel.app/api?username=MatiasAFernandez&show_icons=true&theme=react&border_color=61dafb" alt="Estadísticas de Matias" />
   </a>
 </div>
 
