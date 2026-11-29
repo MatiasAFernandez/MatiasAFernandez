@@ -57,17 +57,17 @@
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> Estadísticas de Github
 
-<p align="center">
-<a href="https://github.com/azizovrafael">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MatiasAFernandez&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MatiasAFernandez&layout=compact&langs_count=8&theme=synthwave&include_all_commits=true&count_private=true"/>
+<div align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats" title="Go to Source">
+    <img width="396" src="https://streak-stats.demolab.com/?user=MatiasAFernandez&theme=react&border=61dafb" alt="Racha de Matias" />
+  </a>
+  <br><br>
+  <a href="https://github.com/stats-organization/github-stats-extended" title="Go to Source">
+    <img width="396" src="https://github-stats-extended.vercel.app/api?username=MatiasAFernandez&show_icons=true&theme=react&border_color=61dafb" alt="Estadísticas de Matias" />
+  </a>
+</div>
 
 ![Mis contribuciones](./profile-3d-contrib/profile-night-rainbow.svg)
-
-</a>
-</p>
-
-
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
